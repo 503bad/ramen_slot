@@ -1,0 +1,53 @@
+; Ramen Slot MOD の設定。書き換えたらゲームを再起動してください。
+; 行頭が ; か # の行はコメントです。消した項目は既定値になります。
+; マルチプレイでは、抽選・お金の処理にはホストの設定が使われます(演出を合わせるため、全員同じ設定にしてください)。
+
+; 設定ファイルの版(配布物で項目が変わると上がります。インストーラが古い設定を .bak に残して置き換えます)
+config_version = 4
+
+; ストアでの名前・値段(ドル)・解放されるお店のレベル
+display_name = スロット
+price = 300
+unlock_level = 1
+
+; 1 回転の掛け金(ドル)と、1 回転の長さ(秒)
+bet = 10
+spin_seconds = 5
+
+; 役の確率(1/320 のような分数でも、0.003 のような小数でも書けます)と配当(ドル)
+prob_777 = 1/480
+payout_777 = 3000
+prob_bell = 1/90
+payout_bell = 500
+prob_plum = 1/30
+payout_plum = 100
+prob_bowl = 1/15
+payout_bowl = 50
+
+; 高レート台: ストアでの名前・値段・解放レベル・掛け金と、通常台と比べた確率の倍率・配当の倍率
+; (既定: 確率は通常台の 1/4、配当は 3 倍)
+high_display_name = スロット(高レート)
+high_price = 500
+high_unlock_level = 1
+high_bet = 10
+high_prob_scale = 1/4
+high_payout_scale = 3
+
+; 効果音(ゲーム内の音のパス)。空にするとその音は鳴りません
+sound_start = /Game/WwiseAudio/Events/02_Customer/Customer_Mov_Machinebutton.Customer_Mov_Machinebutton
+sound_stop = /Game/WwiseAudio/Events/05_Facility/OneShot/Facil_OneShot_WoodTag.Facil_OneShot_WoodTag
+sound_win = /Game/WwiseAudio/Events/05_Facility/OneShot/Facil_OneShot_GambleWin.Facil_OneShot_GambleWin
+sound_win_777 = /Game/WwiseAudio/Events/00_Core/UI/Core_UI_MissionClear.Core_UI_MissionClear
+
+; 1 = スロットに座ったお客さん(NPC)が、ラーメンの注文を忘れてスロットを回す
+;     (掛け金は店の収益になり、当たりの配当は店の資金から払う) / 0 = お客さんの台は回らない
+customers_play = 1
+; お客さんがスロットで遊ぶ時間(ゲーム内の時間。この範囲でランダム)。過ぎると席を立って帰る
+customer_stay_min_hours = 2
+customer_stay_max_hours = 4
+
+; 1 = 毎回の結果を UE4SS.log に書く / 0 = 書かない
+log_spins = 1
+
+; 1 = マルチプレイの同期の診断ログを UE4SS.log に書く(不具合の調査用)
+debug_sync = 0

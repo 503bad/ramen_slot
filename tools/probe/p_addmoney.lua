@@ -1,0 +1,5 @@
+local gs = FindFirstOf("MenGameState")
+out("before", gs.Money)
+local ok, e = pcall(function() gs:ApplyMoneyDelta(1000.0) end)
+out("ApplyMoneyDelta", ok, tostring(e))
+out("after", gs.Money)

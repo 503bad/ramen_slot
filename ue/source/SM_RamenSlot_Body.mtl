@@ -1,0 +1,24 @@
+newmtl Black
+Kd 0.8 0.8 0.8
+
+newmtl Red
+Kd 0.8 0.8 0.8
+
+newmtl Gold
+Kd 0.8 0.8 0.8
+
+newmtl Sign
+Kd 0.8 0.8 0.8
+
+newmtl Dark
+Kd 0.8 0.8 0.8
+
+newmtl Line
+Kd 0.8 0.8 0.8
+
+newmtl Button
+Kd 0.8 0.8 0.8
+
+newmtl Seat
+Kd 0.8 0.8 0.8
+

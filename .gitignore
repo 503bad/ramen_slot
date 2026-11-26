@@ -1,0 +1,39 @@
+# 配布物(scripts/make_package.ps1 の出力。GitHub のリリースに置く)
+dist/
+
+# 同梱する UE4SS の zip(大きいので入れない。入手方法は third_party/ue4ss/README.md)
+third_party/ue4ss/*.zip
+
+# 開発用コマンド受付の作業フォルダ(dev\cmd.lua / out.txt)
+mod/RamenSlot/dev/
+
+# エディタ・OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ログ・クラッシュダンプ
+*.log
+*.dmp
+
+# ビルド出力(CMake / UE のクック・ステージ・中間生成物)
+build_luac/
+build_native/
+ue/build/
+ue/build_pak_out.txt
+ue/RamenSlotContent/Build/
+ue/RamenSlotContent/DerivedDataCache/
+ue/RamenSlotContent/Intermediate/
+ue/RamenSlotContent/Saved/
+ue/RamenSlotContent/Binaries/
+
+# Python キャッシュ
+__pycache__/
+*.pyc
+
+# 作業用の一時スクリプト・ログ
+tools/scratch_*.py
+docs/design/codex_log.txt
